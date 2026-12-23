@@ -1,0 +1,25 @@
+.portfolio-page{background:#fafafa}
+#portfolio-main{width:min(1180px,90%);margin:auto;padding:64px 0 100px}
+.workIntro{display:flex;align-items:end;justify-content:space-between;gap:24px;margin-bottom:48px}
+.workLabel{display:flex;align-items:center;gap:10px;font-weight:600;margin-bottom:14px}
+.workLabel:before{content:"";width:28px;height:4px;background:var(--yellow)}
+.workIntro h1{font-size:clamp(36px,4vw,48px);line-height:1.05}
+.workIntro h1 span{color:var(--yellow)}
+.workIntro>p{max-width:455px;color:#555;font-size:17px;line-height:1.5}
+#portfolio-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.workCard{display:flex;flex-direction:column;align-items:flex-start;background:white;border:1px solid #0002;border-radius:16px;padding:16px;position:relative;transition:box-shadow .25s}
+.workFrame{width:100%;aspect-ratio:1.8;overflow:hidden;border-radius:10px;border:1px solid #0001;background:linear-gradient(125deg,#191919,#050505);color:var(--yellow);display:grid;place-items:center;font:600 clamp(18px,2vw,28px) Poppins,sans-serif;letter-spacing:-.04em}
+.workFrame img{width:100%;height:100%;min-height:0;object-fit:cover;object-position:top;transition:transform .5s}
+.workTag{margin:24px 0 16px;background:#0000000d;color:#555;border-radius:40px;font:500 12px/24px Inter,sans-serif;padding:0 12px}
+.workCard h2{font-size:20px;margin:0 0 16px;overflow-wrap:anywhere;max-width:100%}
+.workAction{margin-top:auto;background:black;color:white;border:none;border-radius:8px;padding:0 13px;font:600 12px/32px Inter,sans-serif;cursor:pointer;text-decoration:none}
+.workAction:after{content:"";position:absolute;inset:0;border-radius:16px}
+.workCard:hover,.workCard:focus-within{box-shadow:0 10px 30px #0001}
+.workCard:hover img{transform:scale(1.045)}
+.workCard:hover .workAction,.workAction:focus-visible{background:var(--yellow);color:black}
+#sample-dialog{margin:auto;width:min(880px,92vw);border:none;border-radius:16px;padding:24px}
+#sample-dialog::backdrop{background:#000a}
+#sample-image{width:100%;max-height:70vh;object-fit:contain}
+#sample-close{position:absolute;right:10px;top:10px;border:none;border-radius:50%;background:var(--yellow);width:40px;height:40px;cursor:pointer;font-size:24px}
+@media(max-width:960px){#portfolio-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.workIntro{display:block}.workIntro>p{margin-top:18px}}
+@media(max-width:640px){#portfolio-grid{grid-template-columns:1fr}#portfolio-main{padding:40px 0}.workIntro{margin-bottom:28px}}
