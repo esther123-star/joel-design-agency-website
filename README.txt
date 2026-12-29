@@ -1,0 +1,1 @@
+Deploy the root folder containing index.html and portfolio.html. Both pages have embedded images, CSS and JavaScript. No build required. The source folder is a separate editable copy with external assets. Changes there do not update the embedded pages automatically.
